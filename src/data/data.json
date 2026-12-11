@@ -1,0 +1,91 @@
+{
+  "rifqiData": {
+    "name": "Rifqi",
+    "role": "Fullstack Developer",
+    "about": {
+      "headline": "Turning ideas into digital experiences.",
+      "description": "I enjoy building modern, intuitive, and meaningful digital experiences through thoughtful design and development.",
+      "details": [
+        {
+          "label": "Based in",
+          "value": "Indonesia"
+        },
+        {
+          "label": "Focus",
+          "value": "Fullstack Development"
+        }
+      ]
+    },
+    "skills": [
+      {
+        "type": "frontend",
+        "title": "Frontend Development",
+        "description": "Building responsive and interactive web experiences.",
+        "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+      },
+      {
+        "type": "backend",
+        "title": "Backend Development",
+        "description": "Creating APIs and managing application data.",
+        "items": ["Node.js", "Express", "Laravel", "PostgreSQL", "MongoDB"]
+      },
+      {
+        "type": "design",
+        "title": "Design & Interface",
+        "description": "Designing clean and intuitive user interfaces.",
+        "items": ["Figma", "UI/UX Design", "Prototyping"]
+      },
+      {
+        "type": "tools",
+        "title": "Development Tools",
+        "description": "Tools that support my development workflow.",
+        "items": ["Git", "GitHub", "VS Code"]
+      }
+    ]
+  },
+
+  "rizalData": {
+    "name": "Rizal",
+    "role": "Frontend Developer",
+    "about": {
+      "headline": "Turning ideas into digital experiences.",
+      "description": "I enjoy building modern, intuitive, and meaningful digital experiences through thoughtful design and development.",
+      "details": [
+        {
+          "label": "Based in",
+          "value": "Indonesia"
+        },
+        {
+          "label": "Focus",
+          "value": "Frontend Development"
+        }
+      ]
+    },
+    "skills": [
+      {
+        "type": "frontend",
+        "title": "Frontend Development",
+        "description": "Building responsive and interactive web experiences.",
+        "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+      },
+      {
+        "type": "backend",
+        "title": "Backend Development",
+        "description": "Creating APIs and managing application data.",
+        "items": ["Node.js", "Express", "Laravel", "MySQL"]
+      },
+      {
+        "type": "design",
+        "title": "Design & Interface",
+        "description": "Designing clean and intuitive user interfaces.",
+        "items": ["Figma", "UI Design", "Prototyping"]
+      },
+      {
+        "type": "tools",
+        "title": "Development Tools",
+        "description": "Tools that support my development workflow.",
+        "items": ["Git", "GitHub", "VS Code"]
+      }
+    ]
+  }
+}
